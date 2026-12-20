@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>國立聯合大學-數位行銷實務</title>
+    <meta name="keywords" content="數位行銷,網頁設計,國立聯合大學,課程">
+    <meta name="description" content="國立聯合大學數位行銷實務課程介紹，學習網站設計與架設技巧">
+    <link rel="icon" type="image/png" href="./img/favicon.png">
+    <meta property="og:image" content="./img/p8-04.jpg">
+    <style>
+        body {
+            font-size: 16px;
+        }
+        * {
+            margin: 0;
+        }
+        body {
+            background-color: #f8f8f8;
+            margin: 0;
+        }
+        header {
+            background-image: url(./img/design_banner.jpg);
+            height: 3%;
+            padding-top: 100px;
+            box-sizing: border-box;
+        }
+        .color-gray {
+            color: gray;
+        }
+        h1 {
+            text-align: center;
+            color: #fafdbc;
+            font-size: 3rem;
+            width: 350px;
+            margin: 0 auto 0.5rem auto;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #fff;
+        }
+        header h2,
+        i {
+            text-align: center;
+            color: #fff;
+        }
+        i {
+            display: block;
+            text-align: center;
+        }
+        main {
+            /* 解決margin collapsing 
+            overflow: auto;
+            padding-block: 1px;;*/
+             display: flow-root;
+            width: min(1024px, 100%);
+            box-sizing: border-box;
+            margin: 0 auto;
+            border-left: 1px solid #ddd;
+            border-right: 1px solid #ddd;
+            padding-inline: 2vw;
+            background-color: #eee;
+        }
+        section,article {
+            margin: 5vw;
+        }
+        div h2 {
+            color: rgb(24, 62, 106);
+            text-align: center;
+            font-style: italic;
+            padding: 20px 0;
+        }
+        h2 {
+            color: #000;
+        }
+        .listItem {
+            list-style-type: none;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #666;
+            line-height: normal
+        }
+        .listItem.last-child {
+            border-bottom: 4px double #000;
+        }
+        img {
+            display: block;
+            border-radius: 10px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-block: 1rem;
+            max-width: 100%;
+        }
+        article {
+            line-height: 1.8;
+        }
+        article h2.last {
+            color: #7f2a2a;
+            text-align: center;
+        }
+        footer {
+            background-color: #aaa;
+            text-align: right;
+            padding: 20px;
+            font-size: 13px;
+            color: #ddd;
+        }
+        ol,
+        ul {
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>網頁設計</h1>
+        <h2><q>成就自己×設計學習</q></h2>
+        <i>— 國立聯合大學 數位行銷實務</i>
+    </header>
+    <main>
+        <section>
+            <h2>學習技能</h2>
+            <ul>
+                <li class="listItem">基本網頁HTML</li>
+                <li class="listItem">美化網頁CSS</li>
+                <li class="listItem last-child">網頁互動JavaScript</li>
+            </ul>
+            <img src="./img/p8-04.jpg" alt="學生分組在筆電前討論，練習 HTML、CSS 與 JavaScript 網頁設計技能">
+        </section>
+        <section>
+            <h2>課程特色</h2>
+            <ol>
+                <li class="listItem">培養全方位設計人才</li>
+                <li class="listItem">設計技巧與實務經驗一起學習</li>
+                <li class="listItem">了解國際風格趨勢</li>
+                <li class="listItem last-child">掌握品牌形象設計</li>
+            </ol>
+            <img src="./img/p8-02.jpg" alt="學生在螢幕前檢視網頁程式碼，將設計技巧結合實務操作">
+        </section>
+        <article>
+            <h2 class="last">課程簡介</h2>
+            <p>
+                數位行銷實務課程從網頁設計基礎出發，帶領同學學習 HTML、CSS 與 JavaScript，並結合設計技巧與實務操作，培養製作與經營網站的能力。以下為隨機文字產生器產生的示範文字：
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur aspernatur cumque beatae ducimus minus
+                excepturi aliquam reprehenderit ipsa deserunt delectus, perferendis voluptatibus quaerat ipsam optio
+                culpa laboriosam? Velit, excepturi eveniet?
+            </p>
+            <p class="listItem color-gray">授課單位：國立聯合大學</p>
+            <p class="listItem color-gray">課程相關問題請洽授課教師</p>
+        </article>
+    </main>
+    <footer>
+        本網頁內容為國立聯合大學數位行銷實務課程教材，僅供學習使用
+    </footer>
+</body>
+</html>
